@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.11](https://github.com/DeRuina/timberjack/compare/v1.4.10...v1.4.11) (2026-12-07)
+
+### Bug Fixes
+
+* bump klauspost/compress to v1.20.5 to resolve GO-2026-6865 govulncheck noise ([#129](https://github.com/DeRuina/timberjack/issues/129), [#130](https://github.com/DeRuina/timberjack/pull/130)) ([03654f1](https://github.com/DeRuina/timberjack/commit/03654f1277a7006368ea217564cc18549dd5e6b8))
+
+> **Note:** this release raises the minimum required Go version from 1.24 to **1.25**, as all fixed versions of klauspost/compress require go >= 1.25. Consumers on Go 1.24 with the default `GOTOOLCHAIN=auto` will transparently download the newer toolchain; consumers who cannot upgrade can stay on v1.4.10. Builds with `-tags timberjack_nozstd` never reached the affected code.
+
 ## [1.4.10](https://github.com/DeRuina/timberjack/compare/v1.4.9...v1.4.10) (2026-11-08)
 
 ### Bug Fixes
